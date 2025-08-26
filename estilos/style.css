@@ -1,0 +1,491 @@
+/* index */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*etiqueta*/
+
+
+p {
+    color: rgb(236, 217, 108);
+    margin-bottom: 10px;
+}
+
+
+/*header */
+header img {
+    width: 150px;
+   
+}
+
+header ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center;
+    margin-right: 8%;
+    font-size: 20px;
+}
+
+nav {
+    width: 50%;
+}
+
+header {
+    background-color: beige;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    
+}
+
+.titulo-principal {
+    color: rgb(8, 8, 168);
+    margin-top: 30px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.textoprincipal {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+    text-align: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: blue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    flex-shrink: 1px;
+}
+
+.textoprincipal img {
+    width: 40%;
+    height: 40%;
+}
+
+
+
+
+
+h2 {
+    font-size: 23px;
+    display: flex;
+    margin: 0%;
+    margin-left: 15px;
+    padding-top: 20px;
+    text-decoration: underline;
+    color: rgb(8, 8, 168);
+    text-align: left
+}
+
+
+h3 {
+    color: rgb(67, 141, 225);
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    margin-left: 15px;
+    padding-bottom: 15px;
+    margin-top: 10px;
+}
+
+
+ul {
+    list-style: none;
+    color: rgb(236, 217, 108);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+
+.iconos {
+    background-color: beige;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+    color: rgb(236, 217, 108);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+}
+
+.clinica {
+    color: rgb(8, 8, 168);
+    display: flex;
+    margin: 20px 0;
+    margin-left: 13px;
+}
+
+
+.dental {
+    color: rgb(236, 229, 93);
+    margin: 20px;
+    font-size: 20px;
+    display: flex;
+    text-align: left;
+}
+
+.contenedorg {
+    display: grid;
+    grid-template-areas:
+        "estetica rehabilitacion"
+        "endodoncia ortodoncia"
+        "cirugia periodoncia"
+        "odontopediatria implantologia";
+
+    /* ancho de cada columna */
+    grid-template-columns: 20% 20%;
+
+    /* alto de cada fila */
+    grid-template-rows: 30px 30px;
+    row-gap: 10px;
+    column-gap: 10px;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    color: rgb(67, 141, 225);
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: overline;
+}
+
+.Estetica-dental {
+    grid-area: estetica;
+}
+
+.Rehabilitacion-oral {
+    grid-area: rehabilitacion;
+}
+
+.Endodoncia {
+    grid-area: endodoncia;
+}
+
+.Ortodoncia {
+    grid-area: ortodoncia;
+}
+
+.Cirugia-maxilofacial {
+    grid-area: cirugia;
+}
+
+.Periodoncia {
+    grid-area: periodoncia;
+}
+
+.Odontopediatria {
+    grid-area: odontopediatria;
+}
+
+.Implantologia {
+    grid-area: implantologia;
+}
+
+
+section img {
+    width: 300px;
+
+}
+
+footer img {
+    width: 50px;
+
+}
+
+.contactanos {
+    font-size: 25px;
+    display: flex;
+    margin: 20px;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+
+
+
+/*pagina servicios*/
+
+
+
+.titulo {
+
+    color: rgb(8, 8, 168);
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    font-size: 30px;
+}
+
+.dentales {
+    color: rgb(67, 141, 225);
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.evaluacion {
+    display: grid;
+    grid-template-areas:
+        "consulta profilaxis"
+        "fluorizacion curaciones"
+        "tratamientos ortodoncia"
+        "extracciones dentaduras";
+
+    grid-template-columns: 27% 27%;
+    grid-template-rows: 30px 30px;
+    row-gap: 30px;
+    column-gap: 30px;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    color: rgb(236, 229, 93);
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: overline;
+    margin: 30px;
+
+}
+
+.consulta-de-evaluacion {
+    grid-area: consulta;
+}
+
+.profilaxis-y-destartraje {
+    grid-area: profilaxis;
+}
+
+.fluorizacion-y-sellantes {
+    grid-area: fluorizacion;
+}
+
+.curaciones {
+    grid-area: curaciones;
+}
+
+.tratamientos-de-conducto {
+    grid-area: tratamientos;
+}
+
+.ortodoncia {
+    grid-area: ortodoncia;
+}
+
+.extracciones-dentales {
+    grid-area: extracciones;
+}
+
+.dentaduras-o-protesis {
+    grid-area: dentaduras;
+}
+
+.caja {
+    background-color: beige;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+    text-align: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+
+}
+
+
+.amalgama {
+    background-color: beige;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+    text-align: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: blue;
+}
+
+
+
+
+
+
+/*pagina contacto*/
+
+.principal {
+    text-align: center;
+    color: rgb(8, 8, 168);
+    margin: 20px;
+    text-decoration: underline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+
+.horarios {
+    text-align: left;
+    color: rgb(8, 8, 168);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.atencion {
+    text-align: left;
+    color:  rgb(236, 229, 93);
+    margin: 10px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.telefono {
+    text-align: left;
+    color: rgb(8, 8, 168);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.textos {
+    text-align: left;
+    color:  rgb(236, 229, 93);
+    margin: 10px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.correo {
+    text-align: left;
+    color: rgb(8, 8, 168);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.mail {
+    text-align: left;
+    color:  rgb(236, 229, 93);
+    margin: 10px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.ubicacion {
+    text-align: left;
+    color: rgb(8, 8, 168);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.direccion {
+    text-align: left;
+    color:  rgb(236, 229, 93);
+    margin: 10px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+
+.contactos{
+    margin: 20px;
+    font-size: 20px;
+}
+
+/* responsive */
+
+/* movile */
+
+@media(max-width: 480px){
+     header{
+        flex-direction: column-reverse;
+     }
+
+     header img{
+        width: 50%;
+        
+     }
+
+     nav{
+        width: 100%;
+     }
+
+     header ul{
+        margin-left: 8px;
+     }
+
+     .textoprincipal{
+        flex-direction: column;
+        font-size: 15px;
+     }
+
+     .textoprincipal img{
+        width: 40%;
+     }
+
+     .iconos{
+        flex-direction: column;
+     }
+
+     .iconos img{
+        width: 30%;
+     }
+
+     .contenedorg{
+        grid-template-areas: 
+        "estetica"
+        "rehabilitacion"
+        "endodoncia"
+        "ortodoncia"
+        "cirugia"
+        "periodoncia"
+        "odontopediatria"
+        "implantologia";
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(8, 30px);
+     }
+
+     footer img{
+        width: 35px;
+        height: 35px;
+     }
+
+     .evaluacion{
+        grid-template-areas:
+        "consulta"
+        "profilaxis"
+        "curaciones"
+        "extracciones"
+        "dentaduras";
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 30px);
+        column-gap: none;
+     }
+
+     .caja{
+        flex-direction: column;
+     }
+
+     .caja img{
+        width: 200px;
+        height: 150px;
+     }
+     
+     .amalgama{
+        flex-direction: column;
+     }
+
+     .amalgama img{
+        width: 180px;
+        height: 180px;
+     }
+}
+
